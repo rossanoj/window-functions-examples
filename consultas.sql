@@ -45,3 +45,23 @@ From (
     From venta v
 ) 
 Where ranking <= 3;
+
+
+
+/*
+    Ejercicio 4 - enumerar clientes jpor localidad
+
+    --row_number()
+    --over()
+    --partition by localidad
+    --nombre y apellido
+*/
+
+Select *,
+    row_number() over (partition by localidad) as rn
+    from clientes
+
+
+/*
+    Ejercicio 5 - 
+*/
